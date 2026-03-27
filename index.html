@@ -1556,17 +1556,28 @@
                     </div>
                 </div>
             </section>
-
-            <!-- TRIMESTRES -->
-            <section id="trimestres" class="section">
-                <div class="section-header"><h1>Configuración de Trimestres</h1></div>
-                <div class="trimestres-config">
-                    <div class="trimestre-card"><h3>Primer Trimestre</h3><div class="form-row"><div class="form-group"><label>Inicio</label><input type="date" id="inicioTrim1"></div><div class="form-group"><label>Fin</label><input type="date" id="finTrim1"></div></div></div>
-                    <div class="trimestre-card"><h3>Segundo Trimestre</h3><div class="form-row"><div class="form-group"><label>Inicio</label><input type="date" id="inicioTrim2"></div><div class="form-group"><label>Fin</label><input type="date" id="finTrim2"></div></div></div>
-                    <div class="trimestre-card"><h3>Tercer Trimestre</h3><div class="form-row"><div class="form-group"><label>Inicio</label><input type="date" id="inicioTrim3"></div><div class="form-group"><label>Fin</label><input type="date" id="finTrim3"></div></div></div>
-                </div>
-                <div class="form-actions"><button class="btn btn-primary" id="guardarTrimestres">Guardar Configuración</button></div>
-            </section>
+<!-- SECCIÓN PERÍODOS -->
+<section id="periodos" class="section">
+    <div class="section-header">
+        <h1>Configuración de Períodos</h1>
+    </div>
+    <div class="periodos-config">
+        <div class="nivel-selector">
+            <label>
+                <input type="radio" name="nivel" value="Secundario" checked> Secundario (3 trimestres)
+            </label>
+            <label>
+                <input type="radio" name="nivel" value="Terciario"> Terciario / Superior (2 cuatrimestres)
+            </label>
+        </div>
+        <div id="periodosContainer" class="periodos-container">
+            <!-- Aquí se cargarán dinámicamente los campos de fecha según el nivel -->
+        </div>
+        <div class="form-actions">
+            <button class="btn btn-primary" id="guardarPeriodos">Guardar Configuración</button>
+        </div>
+    </div>
+</section>
 
             <!-- REPORTES -->
             <section id="reportes" class="section">
