@@ -1388,27 +1388,66 @@
                 </div>
             </section>
 
-            <!-- TEMAS -->
-            <section id="temas" class="section">
-                <div class="section-header">
-                    <h1>Registro de Temas y Tareas</h1>
-                    <button class="btn btn-success" id="btnDescargarTemas">
-                        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
-                            <path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/>
-                        </svg>
-                        Descargar PDF
-                    </button>
-                </div>
-                <div class="temas-form">
-                    <div class="form-row">
-                        <div class="form-group"><label for="fechaTema">Fecha</label><input type="date" id="fechaTema"></div>
-                        <div class="form-group"><label for="temaClase">Tema de Clase del Día</label><input type="text" id="temaClase" placeholder="Ej: Ecuaciones cuadráticas"></div>
-                    </div>
-                    <div class="form-group"><label for="tareasRealizar">Tareas a Realizar</label><textarea id="tareasRealizar" rows="3" placeholder="Describa las tareas o actividades..."></textarea></div>
-                    <div class="form-actions"><button class="btn btn-primary" id="guardarTema">Guardar Registro</button></div>
-                </div>
-                <div class="temas-list" id="temasList"></div>
-            </section>
+           <!-- SECCIÓN TEMAS -->
+<section id="temas" class="section">
+    <div class="section-header">
+        <h1>Registro de Temas y Tareas</h1>
+        <button class="btn btn-success" id="btnDescargarTemas">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                <path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/>
+            </svg>
+            Descargar PDF
+        </button>
+    </div>
+
+    <div class="temas-form">
+        <div class="form-row">
+            <div class="form-group">
+                <label for="temaColegio">Establecimiento</label>
+                <select id="temaColegio">
+                    <option value="">Seleccione un establecimiento</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="temaTurno">Turno</label>
+                <select id="temaTurno">
+                    <option value="">Seleccione un turno</option>
+                    <option value="Mañana">Mañana</option>
+                    <option value="Tarde">Tarde</option>
+                    <option value="Nocturno">Nocturno</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="temaCurso">Curso</label>
+                <select id="temaCurso">
+                    <option value="">Seleccione un curso</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="form-row">
+            <div class="form-group">
+                <label for="fechaTema">Fecha</label>
+                <input type="date" id="fechaTema">
+            </div>
+            <div class="form-group">
+                <label for="temaClase">Tema de Clase del Día</label>
+                <input type="text" id="temaClase" placeholder="Ej: Ecuaciones cuadráticas">
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label for="tareasRealizar">Tareas a Realizar</label>
+            <textarea id="tareasRealizar" rows="3" placeholder="Describa las tareas o actividades..."></textarea>
+        </div>
+
+        <div class="form-actions">
+            <button class="btn btn-primary" id="guardarTema">Guardar Registro</button>
+        </div>
+    </div>
+
+    <div class="temas-list" id="temasList"></div>
+</section>
 
             <!-- CALIFICACIONES -->
             <section id="calificaciones" class="section">
